@@ -1,0 +1,156 @@
+/* Estilo geral da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: bisque;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    animation: fadeIn 2s ease-out;
+    
+}
+
+/* Animação de fade-in para a página */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Estilo do contêiner do formulário */
+.form-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+    animation: slideIn 1s ease-out;
+}
+
+/* Animação de slide-in para o formulário */
+@keyframes slideIn {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Estilo do título do formulário */
+h1{
+    
+    animation: fadeInText 1s ease-out;
+    text-align: center;
+    width: 0px;
+    height: 500px;
+    color: blue;
+    right: auto;
+    
+   
+    
+}
+
+/* Animação de fade-in para o título */
+@keyframes fadeInText {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Estilo dos grupos de entradas */
+.input-group {
+    margin-bottom: 20px;
+}
+
+/* Estilo dos labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Estilo dos campos de entrada */
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+    animation: fieldAnimation 0.5s ease-out;
+}
+
+/* Animação para os campos de entrada */
+@keyframes fieldAnimation {
+    from {
+        transform: scale(0.95);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+
+
+/* Animação para os botões */
+@keyframes buttonAnimation {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Estilo do botão de enviar */
+#submit-button {
+    background-color: #4CAF50;
+    color: white;
+    margin-right: 4%;
+}
+
+/* Estilo do botão de limpar */
+input[type="reset"] {
+    background-color: #f44336;
+    color: white;
+}
+
+/* Efeito de hover nos botões */
+input[type="submit"]:hover, input[type="reset"]:hover {
+    transform: translateY(-2px);
+}
+
+/* Responsividade: ajusta os botões em telas pequenas */
+@media (max-width: 600px) {
+    .buttons {
+        display: flex;
+        flex-direction: column;
+    }
+
+    input[type="submit"], input[type="reset"] {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="form.css">
+    <title>FORMULÁRIO</title>
+</head>
+<body>
+    <h1>Formulario</h1>
+    <form action="Form.js" method="post" autocomplete="on">  
+    <p><label for="inome">nome:</label> <input type="text" name="nome" id="inome" required minlength="5" maxlength="15" size="15" placeholder="Nome do Usuario" autocomplete="username"></p>
+    <p><label for="isobrenome">Sobrenome:</label> <input type="text" name="sobrenome" id="isobrenome" required minlength="5" maxlength="15" size="15" placeholder="Sobrenome do Usuario"></p>
+    
+    <p> <label for="email"> E-mail:</label>
+    <input type="text" name="emeil" id="email" required minlength="15" maxlength="25" placeholder="digite seu E-mail">
+    </p>
+     
+    <p><label for="isen"> senha:</label>
+    <input type="password" name="senha" id="isen" required minlength="8" placeholder="Digite sua Senha" autocomplete="current-password"></p>
+    
+    <p><input type="submit" value="Enviar" id="button">
+    
+    <input type="reset" value="Limpar"></p>
+
+</form>
+    <script src="form.js" ></script>
+</body>
+</html>

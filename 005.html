@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        background-color: rgb(32, 32, 120);
+        color: white;
+        font: 20pt arial;
+    }
+</style>
+
+<body>
+    <h1 id="h1">iniciando em dom</h1>
+    <p>aqui vai o resultado</p>
+    <p name="pg">aprendendo a usar o <strong>DOM</strong> em javaScript</p>
+    <div id="msg">clique aqui</div>
+
+    <script>
+        var corpo = document.body
+        var x1 = document.getElementsByTagName('p')[0];
+        var y1 = document.getElementsByName('pg')[0]
+        var d = document.getElementById('msg')
+        
+        x1.style.color = 'yellow'
+        corpo.style.background = 'black'
+        
+        document.write(y1.innerHTML)
+
+        y1.style.color = 'green'
+        d.style.background = 'red';
+        d.innerText = 'olá'
+
+        var h = document.querySelector('#h1')
+        h1.style.color = 'cyan'
+    </script>
+</body>
+
+</html>
